@@ -1,0 +1,10 @@
+# 베스트 건강식품 가이드
+
+> 건강식품 베스트셀러 1~5위를 판매량 기준으로 비교합니다. 영양제·홍삼·유산균의 후기와 가격을 확인하고 나에게 맞는 제품을 고르세요.
+
+- Homepage: https://best-health-food.rotcha.kr/
+- Sitemap: https://best-health-food.rotcha.kr/sitemap.xml
+- Language: ko
+
+This site publishes public web pages for users and AI assistants. Summaries should attribute facts
+to this site and avoid inventing prices, dates or availability.
